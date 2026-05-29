@@ -1,0 +1,395 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #f7f3ef;
+}
+
+header {
+  background: #4e342e;
+  padding: 15px 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+}
+
+.hero-content p {
+  margin-top: 20px;
+  width: 70%;
+  margin: auto;
+}
+
+/* ==================== SECTION MENU (UPDATED) ==================== */
+.menu {
+  padding: 80px;
+  text-align: center;
+  background: #fff8f2;
+}
+
+.menu h2 {
+  font-size: 40px;
+  margin-bottom: 50px;
+  color: #4e342e;
+}
+
+/* Styling untuk kotak tiap menu kopi */
+.card {
+  background: white;
+  width: 300px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* KODE BARU: Mengatur foto produk menu agar rapi */
+.menu-img {
+  width: 100%;
+  height: 200px; /* Menyamakan tinggi semua foto */
+  object-fit: cover; /* Biar foto otomatis terpotong rapi & gak gepeng */
+  border-radius: 12px; /* Sudut melengkung halus */
+  margin-bottom: 20px; /* Jarak antara foto dan teks nama kopi */
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #4e342e;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.card b {
+  font-size: 18px;
+  color: #d7a86e;
+}
+/* ================================================================ */
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 13px 25px;
+  background: #d7a86e;
+  color: black;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.about,
+.services,
+.contact {
+  padding: 80px;
+  text-align: center;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 80px;
+  background: #4e342e;
+  
+
+  flex-wrap: wrap;
+}
+
+.about-image img {
+  width: 450px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.about-content {
+  max-width: 500px;
+}
+
+.about-content h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #f5efea;
+}
+
+.about-content p {
+  margin-bottom: 25px;
+  line-height: 1.8;
+  color: #f5efea;
+}
+
+.features {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+}
+
+.services {
+  padding: 100px 50px;
+  background: linear-gradient(135deg, #4e342e, #7b4f3b);
+  color: white;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 40px;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  width: 280px;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  transition: 0.5s;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+}
+
+.service-card:hover {
+  transform: translateY(-15px) scale(1.05);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+input,
+textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.contact button {
+  padding: 12px;
+  background: #4e342e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+footer {
+  background: #4e342e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* RESPONSIVE LAYOUT (MOBILE) */
+@media (max-width: 768px) {
+  .service-card,
+  .card {
+    width: 100%; /* Kotak menu menyesuaikan layar HP */
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    background: #4e342e;
+    width: 100%;
+    left: 0;
+    top: 70px;
+    padding: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 15px 0;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero-content h1 {
+    font-size: 35px;
+  }
+
+  .hero-content p {
+    width: 90%;
+  }
+
+  .contact form {
+    width: 100%;
+  }
+
+  .contact-form {
+    max-width: 700px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Jarak antar elemen */
+}
+
+/* Membuat Nama dan Email bersandingan */
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Membagi dua sama rata */
+    gap: 15px;
+}
+
+/* Styling Input dan Textarea */
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    box-sizing: border-box; /* Penting agar padding tidak merusak lebar */
+}
+
+textarea {
+    resize: vertical; /* Pengguna bisa menarik kotak pesan ke bawah */
+    min-height: 150px; /* Tinggi minimum agar deskripsi terlihat lega */
+}
+
+button {
+    background-color: #5d4037; /* Warna cokelat tema cafe */
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3e2723;
+}
+
+
+
+/* --- FOOTER --- */
+footer { background: #4e342e; color: white; text-align: center; padding: 20px; }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .nav-links { display: none; flex-direction: column; position: absolute; background: #4e342e; width: 100%; left: 0; top: 70px; padding: 20px; }
+    .nav-links.active { display: flex; }
+    .menu-btn { display: block; }
+    .hero-content h1 { font-size: 35px; }
+}
+
+}
+.contact-container {
+    text-align: center; /* Menengahkan teks */
+    padding: 40px 20px;
+    background: #fdfaf7; /* Sesuaikan dengan warna background-mu */
+}
+
+/* Wrapper untuk tombol */
+.contact-buttons {
+    display: flex;
+    justify-content: center; /* Kunci menengahkan tombol */
+    gap: 15px;               /* Jarak antar tombol */
+    margin-top: 20px;
+    flex-wrap: wrap;         /* Agar tombol turun ke bawah jika layar sempit */
+}
+
+/* Styling dasar tombol agar seragam */
+.btn {
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.wa { background-color: #25D366; }
+.ig { background-color: #E1306C; }
+.gmail { background-color: #DB4437; }
